@@ -86,6 +86,6 @@ Common to all: Register, Login/Logout, Edit Profile, Change Password.
 5. Visit `http://localhost/blood-donation-system/public/index.php?url=auth/login`
 6. Login with the seeded admin account:
    - Email: `admin@blooddonation.com`
-   - Password: `Admin@123`
+   - Password: `password`
 7. Register a Donor and a Requester account to test the full flow.
 8. Delete `public/hash_generator.php` before deploying live.
